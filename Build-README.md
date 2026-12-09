@@ -1,3 +1,5 @@
+<!-- Developer: Hunter Byerley -->
+
 ## Basic Website Project (Project 1)
 
 ## Project Overview
